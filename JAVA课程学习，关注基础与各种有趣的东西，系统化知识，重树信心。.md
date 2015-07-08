@@ -7,11 +7,11 @@
 6. 编程之美
 
 ## java进阶
-1.分布式系统设计概论
-2.ZooKeeper解析
-3.Spring解析
-4.Hibernate学习
-5.领域驱动设计
+1. 分布式系统设计概论
+2. ZooKeeper解析
+3. Spring解析
+4. Hibernate学习
+5. 领域驱动设计
 
 ## 项目设计
 
