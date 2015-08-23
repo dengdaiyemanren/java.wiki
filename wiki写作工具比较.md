@@ -1,1 +1,1 @@
-![wiki工具比较](http://vdisk-thumb-4.wcdn.cn/frame.1024x768/download.weipan.cn/134531239/22b5a2de5c631a53798309fe7751bd6ca4572cce?ssig=noeEXwHTML&Expires=2440311791&KID=sae,l30zoo1wmz)
+![wiki工具比较](https://github.com/dengdaiyemanren/onetopiconeday/blob/master/src/main/resource/QQ%E5%9B%BE%E7%89%8720150823123554.png)
