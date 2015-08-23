@@ -1,1 +1,1 @@
-![wiki工具比较](https://github.com/dengdaiyemanren/onetopiconeday/blob/master/src/main/resource/QQ%E5%9B%BE%E7%89%8720150823123554.png)
+![wiki工具比较](https://github.com/dengdaiyemanren/java/blob/master/resource/picture/wikicompare/QQ%E5%9B%BE%E7%89%8720150823123554.png)
