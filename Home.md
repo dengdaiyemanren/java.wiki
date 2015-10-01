@@ -1,7 +1,7 @@
 *  [MarkDown语法参考leanote](http://blog.leanote.com/post/freewalk/Markdown-%E8%AF%AD%E6%B3%95%E6%89%8B%E5%86%8C)
 *  [java高亮展示](#java高亮展示)  
 *  [引用格式](#引用格式)
-** [引用格式2](#引用格式)
+** [link图片展示](#link图片展示)
 
 ## java高亮展示  ##
 原文格式:
