@@ -36,5 +36,11 @@ public interface TaskExecutor extends Executor {
 显示效果：
 ![java学习导图](https://github.com/dengdaiyemanren/java/blob/master/resource/picture/javalearn/java%E5%AD%A6%E4%B9%A0%E5%AF%BC%E5%9B%BE.png)
 
-
-
+## 引用格式 ##
+<pre>
+> 
+>>
+</pre>
+显示效果：
+>引用原文1
+>>引用原文2
