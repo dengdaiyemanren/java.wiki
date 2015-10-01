@@ -10,7 +10,7 @@ MarkDown语法可以参考[leanote][1]
 ```
 </pre>
 ----
-显示格式：
+显示效果：
 ```java
 public interface TaskExecutor extends Executor {
 
@@ -27,3 +27,14 @@ public interface TaskExecutor extends Executor {
 
 }
 ```
+
+## link图片展示 ##
+<pre>
+![java学习导图](https://github.com/dengdaiyemanren/java/blob/master/resource/picture/javalearn/java%E5%AD%A6%E4%B9%A0%E5%AF%BC%E5%9B%BE.png)
+</pre>
+----
+显示效果：
+![java学习导图](https://github.com/dengdaiyemanren/java/blob/master/resource/picture/javalearn/java%E5%AD%A6%E4%B9%A0%E5%AF%BC%E5%9B%BE.png)
+
+
+
