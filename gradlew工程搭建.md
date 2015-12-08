@@ -1,10 +1,18 @@
+## URL参考 ##
+http://my.oschina.net/enyo/blog/369843
+
+http://m.blog.csdn.net/blog/HelloXiaoYueYue/43306255
 ## 下载及安装 ##
 ### 下载 ###
 http://gradle.org/gradle-download/
+
+
 ### 设置Home及path ###
 > GRADLE_HOME = D:\gradle\gradle-2.9-bin\gradle-2.9
 
 > Path = %GRADLE_HOME%\bin
+
+## eclipse插件 ##
 
 ## 生成eclipse工程 ##
 > gradlew eclipse
