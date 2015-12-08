@@ -13,6 +13,9 @@ http://gradle.org/gradle-download/
 > Path = %GRADLE_HOME%\bin
 
 ## eclipse插件 ##
+更新地址：
+gradle - http://dist.springsource.com/release/TOOLS/update/e4.5/
+更新图片：
 
 ## 生成eclipse工程 ##
 > gradlew eclipse
