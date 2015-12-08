@@ -1,3 +1,13 @@
+## 下载及安装 ##
+### 下载 ###
+http://gradle.org/gradle-download/
+### 设置Home及path ###
+> GRADLE_HOME = D:\gradle\gradle-2.9-bin\gradle-2.9
+
+> Path = %GRADLE_HOME%\bin
+
+
+
 ## 错误 ##
 bug解决参考：
 http://blog.csdn.net/lonewolf521125/article/details/44851219
