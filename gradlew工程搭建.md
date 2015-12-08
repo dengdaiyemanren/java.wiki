@@ -1,0 +1,16 @@
+## 错误 ##
+````java
+* Where:
+Build file 'D:\project\java\jd-gui-master\build.gradle' line: 63
+
+* What went wrong:
+A problem occurred evaluating root project 'jd-gui'.
+> Could not resolve all dependencies for configuration ':app:runtime'.
+   > Could not download antlr4-runtime.jar (org.antlr:antlr4-runtime:4.5)
+      > Could not get resource 'https://repo1.maven.org/maven2/org/antlr/antlr4-runtime/4.5/antlr4-runtime-4.5.jar'.
+         > Could not GET 'https://repo1.maven.org/maven2/org/antlr/antlr4-runtime/4.5/antlr4-runtime-4.5.jar'.
+            > peer not authenticated
+
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output.
+````
