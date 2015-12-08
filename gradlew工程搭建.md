@@ -1,7 +1,20 @@
 ## 错误 ##
 bug解决参考：
 http://blog.csdn.net/lonewolf521125/article/details/44851219
+````java
+repositories {
+    jcenter {
+        url "http://jcenter.bintray.com/"
+    }
+}
 
+repositories {
+    maven  {
+        url "http://repo1.maven.org/maven2"
+    }
+}
+
+````
 ````java
 * Where:
 Build file 'D:\project\java\jd-gui-master\build.gradle' line: 63
