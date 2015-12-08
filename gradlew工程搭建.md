@@ -6,7 +6,8 @@ http://gradle.org/gradle-download/
 
 > Path = %GRADLE_HOME%\bin
 
-
+## 生成eclipse工程 ##
+> gradlew eclipse
 
 ## 错误 ##
 bug解决参考：
