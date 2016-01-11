@@ -4,7 +4,8 @@
    *  [link图片展示](#link图片展示) 
    *  [link锚点](#link锚点) 
    *  [行内式](#行内式) 
-*  [引用](#引用) 
+*  [引用](#引用)  
+*  [table](#table)
 
 ----
 ## java高亮展示  ##
@@ -55,6 +56,7 @@ public interface TaskExecutor extends Executor {
 [百度](http://www.baidu.com)
 
 ## 引用 ##
+<pre>
 >> 条数1
 >> 条数2
 </pre>
@@ -62,3 +64,19 @@ public interface TaskExecutor extends Executor {
 > ## 标题1 ##
 >> 条数1  
 >> 条数2  
+
+## table ##
+<pre>
+| 项目      |    价格 | 数量  |
+| :-------- | --------:| :--: |
+| Computer  | 1600 元 |  5   |
+| Phone     |   12 元 |  12  |
+| Pipe      |    1 元 | 234  |
+</pre>
+显示效果：
+
+| 项目      |    价格 | 数量  |
+| :-------- | --------:| :--: |
+| Computer  | 1600 元 |  5   |
+| Phone     |   12 元 |  12  |
+| Pipe      |    1 元 | 234  |
