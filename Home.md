@@ -5,7 +5,8 @@
    *  [link锚点](#link锚点) 
    *  [行内式](#行内式) 
 *  [引用](#引用)  
-*  [table](#table)
+*  [table](#table) 
+*  [todo](#todo)
 
 ----
 ## java高亮展示  ##
@@ -80,3 +81,12 @@ public interface TaskExecutor extends Executor {
 | Computer  | 1600 元 |  5   |
 | Phone     |   12 元 |  12  |
 | Pipe      |    1 元 | 234  |
+
+## todo ##
+<pre>
+- [x] 第一章
+- [ ] 第二章
+</pre>
+显示效果：
+- [x] 第一章
+- [ ] 第二章
