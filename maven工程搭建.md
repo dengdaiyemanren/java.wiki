@@ -23,6 +23,7 @@ MAVEN = %MAVEN_HOME%\bin
       <name>Human Readable Name for this Mirror.</name>
       <url>http://maven.oschina.net/</url>
     </mirror>
+http://repository.sonatype.org/content/groups/public/
 `
 ### 建立父子工程 ###
 
