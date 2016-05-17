@@ -5,6 +5,8 @@ maven eclipse下载路径：
 
 安装maven以及maven eclipse插件：
 
+插件下载：http://maven.apache.org/archives/maven-1.x/plugins/eclipse/downloads.html
+
 ## 配置maven ##
 ### 配置环境变量 ###
 MAVEN_HOME = D:\maven\maven\apache-maven-3.3.3
