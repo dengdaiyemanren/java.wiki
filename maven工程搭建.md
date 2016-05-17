@@ -37,3 +37,6 @@ http://somebody-hjh.iteye.com/blog/726086
 
 插件的运行方式为： 
 ` mvn groupID:artifactID:version:goal  `
+
+### 常见问题解决 ###
+http://blog.csdn.net/xxd851116/article/details/25197373
